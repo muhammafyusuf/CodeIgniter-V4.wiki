@@ -1,3 +1,38 @@
+![image](https://user-images.githubusercontent.com/62318627/86511920-9faae300-be27-11ea-83ef-fff055344946.png)
+
+
+Rencananya:
+
+Pada aplikasi yang kita buat ini adalah halam login untuk user
+
+Login merupakan fitur yang wajib ada di setiap sistem apapun.
+
+Pada sistem informasi modern, login merupakan cara untuk mengamankan data dari pihak yang tidak berwenang.
+
+Login juga merupakan cara untuk membagi hak akses halaman (page) kepada pengguna tertentu.
+
+Didalam sistem login, terdapat session atau token yang digunakan untuk melacak aksi dari pengguna (user). Dengan demikian, hak akses user akan 
+dengan mudah dikelompokkan.
+
+Membuat sistem login dengan codeigniter, terkadang merupakan hal yang sulit bagi sebagai besar pemula.
+
+### PERSIAPAN :
+
+Sebelum proses pembuatan, ada tahap yang tidak boleh anda lewatkan begitu saja. Yaitu tahap persiapan.
+
+Apa saja yang perlu anda persiapkan?
+
+### Berikut listnya:
+
+Codeiginter, jika anda belum memilikinya silahkan download di situs resminya www.codeigniter.com
+
+
+Bootstrap, bootstrap ini berfungsi untuk mempercantik tampilan. Jika anda belum memilikinya, silahkan download di situs resminya 
+www.getbootstrap.com
+
+
+### langsung saja kita memulai pembuatannya seperti berikut : 
+
 
 ![image](https://user-images.githubusercontent.com/62318627/86451151-b4627a80-bd44-11ea-99a8-1189d0237906.png)
 
