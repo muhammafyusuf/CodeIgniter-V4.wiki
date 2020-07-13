@@ -41,6 +41,7 @@ Database dll kita menggunakan yang kemaren saja jadi langsung saja..
 ## Step #3. Membuat file Model
 
 Selanjutnya buat file model bernama “User_model.php” pada folder “app/Models”, kemudian ketikan kode berikut:
+disine 'user' merupakan nama tabel yang ada di database
 
 ![image](https://user-images.githubusercontent.com/62318627/87249350-cf419700-c488-11ea-9ead-34e1780088f8.png)
 
@@ -48,6 +49,7 @@ Selanjutnya buat file model bernama “User_model.php” pada folder “app/Mode
 ## Step #4. Membuat file Controller
 
 Selanjutnya buat file controllerl bernama disini saya pakai nama “User_login.php” pada folder “app/controller”, kemudian ketikan kode berikut:
+pada public function index terdapat /user_view itu merupakan file view yang akan di tampilkan
 
 ![image](https://user-images.githubusercontent.com/62318627/87249365-dff20d00-c488-11ea-8958-437d399363e7.png)
 ![image](https://user-images.githubusercontent.com/62318627/87249373-f304dd00-c488-11ea-837d-cc6866950d8c.png)
