@@ -25,6 +25,9 @@ Bootstrap v4.4.x. bisa pakai yang online
 
 https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css
 
+untuk Bootstrap dan JQuery nanti akan di gunakan pada view, jadi tinggal copas tidak perlu download
+
+
 ## Step #2. Instalasi Codeigniter 4
 
 Karena kemaren kita sudah membuat login dengan Codeigniter 4 maka kali ini kita akan menggunakan folder project kemaren,
