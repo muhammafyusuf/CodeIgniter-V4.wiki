@@ -103,8 +103,9 @@ Di bagian user_login/index  user_login merupakan nama controller, sedangkan inde
 
 jadi apabila kita login dengan email yang terdaftar dia akan otomatis masuk ke halaman CRUD
 
-![image](https://user-images.githubusercontent.com/62318627/87249531-ca311780-c489-11ea-8be7-e3439e1d8d2e.png)
-![image](https://user-images.githubusercontent.com/62318627/87249556-f3ea3e80-c489-11ea-9188-30d1434340aa.png)
+              ![image](https://user-images.githubusercontent.com/62318627/87249531-ca311780-c489-11ea-8be7-e3439e1d8d2e.png)
+
+              ![image](https://user-images.githubusercontent.com/62318627/87249556-f3ea3e80-c489-11ea-9188-30d1434340aa.png)
 
 
 
