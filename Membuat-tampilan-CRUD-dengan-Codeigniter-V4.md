@@ -59,7 +59,6 @@ pada public function index terdapat /user_view itu merupakan file view yang akan
 
 Selanjutnya buat file view bernama “User_view.php” pada folder “app/Views”, kemudian ketikan kode berikut:
 
-![image](https://user-images.githubusercontent.com/62318627/87249385-0617ad00-c489-11ea-8695-60a209fdd65e.png)
 ![image](https://user-images.githubusercontent.com/62318627/87249390-0b74f780-c489-11ea-8a29-34a68ac2c1a6.png)
 ![image](https://user-images.githubusercontent.com/62318627/87249393-0f087e80-c489-11ea-9354-1cc9bf487fb3.png)
 ![image](https://user-images.githubusercontent.com/62318627/87249395-116ad880-c489-11ea-87e2-2374a96e7722.png)
